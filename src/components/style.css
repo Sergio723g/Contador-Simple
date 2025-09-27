@@ -1,0 +1,19 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contenedor {
+  background-color: black;
+  width: 500px;
+  height: 120px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+}
+
+.fondo{
+  color: white;
+  font-size: 50px;
+}
